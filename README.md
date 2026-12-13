@@ -1,48 +1,37 @@
-# Tajuddin Ahmed Bijoy
+![Tajuddin Ahmed Bijoy, full-stack developer and AI engineer, Dhaka, Bangladesh](assets/hero.svg?v=1)
 
-Full-stack developer and AI engineer based in Dhaka, Bangladesh.
+![Capabilities, and interests: football, movies and TV, gaming](assets/about-life.svg?v=1)
 
-![Profile portrait and roles](assets/hero.svg?v=1)
+![Technology stack](assets/stack.svg?v=1)
 
-![Web application development, LLM evaluation, retrieval-augmented AI, forecasting and energy scheduling](assets/about-life.svg?v=1)
-
-![Technical stack for frontend, backend, data and deployment](assets/stack.svg?v=1)
-
-![Developer ID, client work and selected projects](assets/id-dashboard.svg?v=1)
+![Developer ID with verified, dated stats](assets/id-dashboard.svg?v=1)
 
 ## Client Work
 
-| Project | My work |
+| Project | What I built |
 | --- | --- |
-| [Denz](https://denzapparel.com/) | Built an apparel storefront with checkout, order tracking, customer and admin dashboards, and role-based access in Supabase. |
-| [Farhana Afroz Foundation](https://github.com/Bijoy2406/ngo_donation) | Built a nonprofit website with Sanity CMS, event galleries and a QR-code donation flow. |
-| [SSRN](https://ssrn-app.netlify.app/Ssrn) | Turned Figma designs into a responsive chauffeur-booking frontend with account flows and custom date and time pickers. |
-| [Tamzid Navid Portfolio](https://tamzidnavid.netlify.app/) | Built a photographer and cinematographer portfolio with YAML-editable content and GSAP scroll animations. |
+| [Denz](https://denzapparel.com/) | Clothing store with cart, checkout and order tracking, customer and admin dashboards, role-based access through Supabase Row-Level Security, Google OAuth, and AVIF/WebP image delivery. Next.js, TypeScript, Supabase. |
+| [Farhana Afroz Foundation](https://farhanaafrozfoundation.org/) | Non-profit website with event galleries, a QR-code donation flow and Sanity CMS. Staff edit content themselves, and webhook-triggered ISR publishes it without a redeploy. Next.js, Sanity. |
+| [SSRN](https://ssrn-app.netlify.app/) | Chauffeur ride-booking frontend built from Figma designs: OTP login and password reset, a multi-step booking flow and custom date, time and duration pickers. Delivered through 119+ reviewed pull requests for a US client. |
+| [Tamzid Navid](https://tamzidnavid.netlify.app/) | Photographer and cinematographer portfolio for a US client, with YAML-driven content and GSAP scroll animations tuned for desktop and mobile. Next.js 15, React 19, Tailwind 4. |
 
-## Selected Projects
+## Best Work
 
-| Project | My work |
+| Project | What it is |
 | --- | --- |
-| [GridPilot AI](https://github.com/Bijoy2406/GridPilot) | Led optimization and backend for a factory energy controller that schedules solar, storage, flexible loads and diesel generation. An LLM explains the schedule. |
-| [Sundarban](https://github.com/Bijoy2406/Sundarban) | Built the blockchain layer for an AI wallet prototype with transaction simulation, approval controls and an auditable transaction log. |
-| [CampusCrew](https://github.com/AsifAvaas/CampusCrew) | Built the RAG chatbot for a campus event platform and contributed to the UI, payments and QR-verifiable certificates. |
-| [Messenger Voice Bot](https://github.com/Bijoy2406/transcribe_bot) | Built a Messenger bot that transcribes and summarizes Bangla and Banglish voice notes. |
-| [OctaByte](https://github.com/XGNoir95/OctaByte) | Co-developed a Flutter app with a PC builder, a marketplace, chat and a community feed. |
-| [RefinedTech](https://github.com/Bijoy2406/RefinedTech) | Built the backend for a refurbished electronics marketplace with role-based dashboards and an escrow payment flow. |
-| [QuickLift](https://github.com/Bijoy2406/QuickLift) | Built the React frontend for ride booking, trip history and real-time tracking with Google Maps. |
-| [Kickoff](https://fixture.vercel.app/) | Built a FIFA tournament tracker for fixtures, results and match history. |
+| [GridPilot AI](https://github.com/Bijoy2406/GridPilot) · [demo](https://gridpilot.xven.app) | Seven-agent controller that plans a factory's solar, battery, EV charging and diesel for the next 24 hours. A MILP optimiser decides and the LLM only explains, with every figure checked. On simulated site data with real Dhaka weather, a 366-day backtest cut energy cost 4.7% against a solar-first rule and diesel use 66%. I led agents, optimisation and backend. |
+| [Sundarban](https://github.com/Bijoy2406/Sundarban) | AI wallet agent behind a security firewall, built for FinTechathon 2026. In a red-team run of 40 attacks, the firewalled agent executed none and a naive agent executed 38. I built the Solidity and Foundry blockchain layer and the Sepolia-anchored audit log. |
+| [CampusCrew](https://github.com/AsifAvaas/CampusCrew) | Campus event platform and **hackathon 1st Runner-Up**. I contributed 25+ merged PRs: JWT auth, bKash payments, QR-verified PDF certificates and a RAG chatbot on Gemini embeddings and Qdrant. |
+| [CineVault](https://movie2406.netlify.app) | No-account streaming PWA. A per-viewer FFmpeg proxy copies video, transcodes audio to AAC and streams fragmented MP4 into Media Source Extensions, with subtitles and a stream cap. Extends an open-source client. |
+| [Messenger Voice Bot](https://github.com/Bijoy2406/transcribe_bot) | Facebook Messenger bot that transcribes and summarises voice notes in Bangla and code-mixed Banglish with one Gemini call, behind a non-blocking webhook pipeline. |
+| MakeUGC (ARKLAB), private repo | Hackathon SaaS for AI virtual influencers and UGC video. I built the client UI and API layer, about 4,600 lines, and specified the social publishing module. |
+| [OctaByte](https://github.com/XGNoir95/OctaByte) | Flutter and Firebase app with a live-pricing PC builder, a peer-to-peer marketplace with chat, and a community feed. Co-developed. |
+| [RefinedTech](https://github.com/Bijoy2406/RefinedTech) | Refurbished-electronics marketplace. I built the Laravel backend: role-based dashboards, escrow payments, condition verification and a recommendation API. |
+| [QuickLift](https://github.com/Bijoy2406/QuickLift) | Ride-sharing platform. I built the React frontend with live ride tracking and Google Maps route optimisation. |
+| [Kickoff](https://fixture.vercel.app) | FIFA tournament tracker for a friends' league: fixtures, results and match history. React, Convex, Clerk, Gemini. |
 
-![Pointing portrait and social platforms](assets/connect.svg?v=1)
+![Connect: LinkedIn and portfolio](assets/connect.svg?v=1)
 
-[LinkedIn](https://www.linkedin.com/in/bijoy2406/) · [Portfolio](https://bijoy.ami.bd/)
+**[LinkedIn](https://www.linkedin.com/in/bijoy2406/)** · **[Portfolio](https://bijoy.ami.bd/)**
 
-<details>
-<summary>Technical skills</summary>
-
-- **Frontend** — React, Next.js, TypeScript, Tailwind CSS
-- **Backend** — Python, FastAPI, Node.js, Express
-- **Data and deployment** — MongoDB, Supabase, Docker, Git
-
-</details>
-
-[Embedded asset sources and licenses](licenses/SOURCES.md)
+<sub>Fonts, icons and photo sources: [licenses/SOURCES.md](licenses/SOURCES.md)</sub>
